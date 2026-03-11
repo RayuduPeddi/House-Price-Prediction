@@ -1,0 +1,7 @@
+{
+  "name": "GeoPrice AI",
+  "description": "AI-powered house price prediction using geospatial features and housing data.",
+  "requestFramePermissions": [
+    "geolocation"
+  ]
+}
